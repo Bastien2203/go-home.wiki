@@ -1,5 +1,3 @@
-# Welcome to go-home
-
 **go-home** is a lightweight bridge for home devices written in Go. It is designed to be modular, fast, and easy to deploy using Docker.
 
 ## Architecture
