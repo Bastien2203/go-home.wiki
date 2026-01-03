@@ -1,5 +1,3 @@
-# Installation Guide 🚀
-
 The easiest way to run `go-home` is using Docker Compose.
 
 ## 1. Prerequisites
